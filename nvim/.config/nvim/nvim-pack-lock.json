@@ -1,7 +1,7 @@
 {
   "plugins": {
     "conform.nvim": {
-      "rev": "016802de402556da54c36bd7359b441266b01cdd",
+      "rev": "d016443b1275c990cb7b278777e1129ee403191f",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "copilot.vim": {
@@ -21,71 +21,71 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.ai": {
-      "rev": "d0c4987a1ead2bcf4eb22cc9815c662d76677c08",
+      "rev": "813d10a43d5d4eda4816e6a27eb6bf6250f75ea8",
       "src": "https://github.com/nvim-mini/mini.ai"
     },
     "mini.align": {
-      "rev": "b4b402d0455e022b878c30971e02e0d7780e6d9e",
+      "rev": "b66a8300762ba0ec34236c995f6d45031f9d089c",
       "src": "https://github.com/nvim-mini/mini.align"
     },
     "mini.animate": {
-      "rev": "ed7d4a2a6fac1777e6da1446127eea87dd2419b5",
+      "rev": "e9c962aaa2c51e856ba7efd553eeaab965e782ad",
       "src": "https://github.com/nvim-mini/mini.animate"
     },
     "mini.clue": {
-      "rev": "79974f485028a3212f5a3f23b0095f8d0ae6f494",
+      "rev": "7e27c1661b3d562e780ab06c996a3934034f5859",
       "src": "https://github.com/nvim-mini/mini.clue"
     },
     "mini.comment": {
-      "rev": "7b6e37ad79a9d11ff08e6706d5d84eaf4c389213",
+      "rev": "849c243e0fc5265c95e751cf8ece23f20daa4dd5",
       "src": "https://github.com/nvim-mini/mini.comment"
     },
     "mini.completion": {
-      "rev": "ace27587795b84ae6a83b9bc7ff63aec0eebc252",
+      "rev": "cdf8bdff3d98b1ef10dde0a3d4e727358fa89d41",
       "src": "https://github.com/nvim-mini/mini.completion"
     },
     "mini.deps": {
-      "rev": "c5b90b04661cc3a099ea81bd4f29fc6949289f99",
+      "rev": "4315603c9bb0db433f31ad1e5f5e97deaacb3fe9",
       "src": "https://github.com/nvim-mini/mini.deps"
     },
     "mini.diff": {
-      "rev": "47ab8cf21c62cfd952008f2b9e79417c98173ec1",
+      "rev": "92385df93f81a0934e50c03615865041bc074b28",
       "src": "https://github.com/nvim-mini/mini.diff"
     },
     "mini.extra": {
-      "rev": "6cbc59d875a9768819091d0a56223205022cbe72",
+      "rev": "4384356a18a230de6f4c930a8fc720085c3fa0df",
       "src": "https://github.com/nvim-mini/mini.extra"
     },
     "mini.files": {
-      "rev": "638b80cb985c89ca2a98eed72c552c8d485a3d5b",
+      "rev": "bf671396edd8b462c98044376582bb3a2ce79a80",
       "src": "https://github.com/nvim-mini/mini.files"
     },
     "mini.hipatterns": {
-      "rev": "247c0173579a29af60f25f00671a75c57090be9c",
+      "rev": "012ae1f3070ad47973d09c730091be2ee4bef09c",
       "src": "https://github.com/nvim-mini/mini.hipatterns"
     },
     "mini.icons": {
-      "rev": "eab3e692d796d78ea6ffc978d8a380ff26fcf4e3",
+      "rev": "5d58117d176c133f4cb5585ec8cb3450881c89a0",
       "src": "https://github.com/nvim-mini/mini.icons"
     },
     "mini.indentscope": {
-      "rev": "f75e6e4d560641cbb42e97182819af0175bdfe0e",
+      "rev": "9cc15a46d5082ee75b921b6be8c1f7784da7eea9",
       "src": "https://github.com/nvim-mini/mini.indentscope"
     },
     "mini.pick": {
-      "rev": "32ead2c8016a68487de87f23d604135843b0196d",
+      "rev": "da1e0a2ffc88e25a69261624668f11b48268146b",
       "src": "https://github.com/nvim-mini/mini.pick"
     },
     "mini.statusline": {
-      "rev": "d7133a9a244a8d93ccee42ff37fb9499af5956fb",
+      "rev": "5b71f198cf3a2039d1786362274316841379b665",
       "src": "https://github.com/nvim-mini/mini.statusline"
     },
     "nvim-lspconfig": {
-      "rev": "77b7432d4770d23b277d37923e5a08a442d8bb07",
+      "rev": "6b6f65de414c5e5962ce4f68e2a73bb4affcf334",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
-      "rev": "a2f694478be07f89c2d03cc17858a8745a400c4b",
+      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
@@ -94,11 +94,11 @@
       "version": "'main'"
     },
     "oil.nvim": {
-      "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
+      "rev": "4111fbea7a68b1f64527f3e531f78be895b286ee",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "onedark.nvim": {
-      "rev": "df4792accde9db0043121f32628bcf8e645d9aea",
+      "rev": "d2f3498662c69e5853a0a628160a979eba0b3d56",
       "src": "https://github.com/navarasu/onedark.nvim"
     },
     "vim-endwise": {
